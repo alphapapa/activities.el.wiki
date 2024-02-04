@@ -1,6 +1,6 @@
 ### Pretty-Hydra
 
-On this page, you will find essential code-blocks and a package list to assist you in establishing your unique activities Hydra menu. The purpose of the Hydra is to enable users to swiftly interact with various helpful 'activity' features by executing designated commands using assigned keybindings.
+On this page, you will find essential code-blocks and a package list to assist you in establishing your unique `activities` Hydra menu. The purpose of the Hydra is to enable users to swiftly interact with various helpful 'activity' features by executing designated commands using assigned keybindings.
 
 #### Preview
 ![Workspace 2024-02-04 22:19:35](https://github.com/alphapapa/activities.el/assets/53710398/ca5f517f-932f-4ee8-8fa0-5d5b50746ffb)
@@ -13,9 +13,10 @@ On this page, you will find essential code-blocks and a package list to assist y
 
 #### Implementation
 
-Snippet to create the titles of our pretty-hydra's:
 > [!NOTE]  
-> I do not recall where I got this snippet from but the credits belong to the original author who wrote this snippet!
+> Credits of the snippet provided below belongs to the original author whom I cannot seem to recall.
+
+Once you have installed the required packages, proceed by adding the `cl-defun` function provided below to help your pretty-hydra menu generate a pretty title (+icon) for your hydra menus.
 
 ```emacs-lisp
 (cl-defun pretty-hydra-title (title &optional icon-type icon-name
@@ -33,6 +34,8 @@ Snippet to create the titles of our pretty-hydra's:
               "  "))))
        (propertize title 'face face))))
 ```
+
+After adding the `pretty-hydra-title` snippet to your Emacs configuration, paste the following Pretty-Hydra example into your config file and customize it according to your preferences.
 
 ```emacs-lisp
 (with-eval-after-load 'pretty-hydra
